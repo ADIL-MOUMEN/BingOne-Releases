@@ -1,0 +1,34 @@
+BingOne by Adil — Licence d’utilisation
+
+Copyright © 2026 Adil Moumen. Tous droits réservés.
+
+1. Champ d’application
+Cette licence couvre les éléments originaux de BingOne dont Adil Moumen
+détient les droits, à partir de la version 0.4.11. Les composants tiers
+demeurent sous leurs propres licences. Les droits accordés pour les
+versions antérieures sous leur licence respective restent applicables.
+
+2. Utilisation autorisée
+Adil Moumen accorde à l’utilisateur final une licence non exclusive et
+gratuite pour installer et utiliser une copie obtenue par un canal autorisé,
+à titre personnel, éducatif ou professionnel, et en faire une copie de
+sauvegarde pour son propre usage.
+
+3. Partage et droits réservés
+Vous pouvez partager le lien officiel de téléchargement. Pour les seuls
+éléments originaux couverts par cette licence, leur redistribution, leur
+vente, leur sous-licence et la publication de versions modifiées nécessitent
+l’autorisation écrite du titulaire des droits, sauf dans les cas permis
+par la loi applicable.
+
+4. Composants tiers
+Les licences et avis des composants tiers sont détaillés dans
+THIRD-PARTY-NOTICES.md et les textes de licence qui accompagnent le logiciel.
+Cette licence n’impose aucune restriction supplémentaire aux droits que
+ces licences vous accordent. Elle ne limite pas les droits impératifs,
+notamment ceux concernant l’étude du logiciel et l’interopérabilité.
+
+5. Garantie
+BingOne est fourni en l’état, sans garantie supplémentaire dans la mesure
+permise par la loi applicable. Les droits et garanties auxquels la loi
+interdit de déroger restent applicables.
